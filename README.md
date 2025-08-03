@@ -430,4 +430,4 @@ python3 improved_extractor.py --file your_file.txt --schema your_schema.json
 
 ---
 
-**Ready to convert unstructured text to perfect JSON? Start with `python3 improved_extractor.py --demo` right now!** 
+**Start with `python3 improved_extractor.py --demo` ** 
