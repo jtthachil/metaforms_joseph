@@ -1,0 +1,183 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Legal Contract Extraction Schema",
+  "properties": {
+    "contract_info": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string"},
+        "effective_date": {"type": "string", "format": "date"},
+        "contract_type": {"type": "string"},
+        "governing_law": {"type": "string"}
+      },
+      "required": ["title", "effective_date"]
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {"type": "string", "enum": ["client", "contractor", "vendor", "supplier", "partner"]},
+          "company_name": {"type": "string"},
+          "legal_entity_type": {"type": "string"},
+          "address": {
+            "type": "object",
+            "properties": {
+              "street": {"type": "string"},
+              "city": {"type": "string"},
+              "state": {"type": "string"},
+              "zip_code": {"type": "string"},
+              "country": {"type": "string", "default": "USA"}
+            }
+          },
+          "contact_info": {
+            "type": "object",
+            "properties": {
+              "phone": {"type": "string"},
+              "email": {"type": "string", "format": "email"}
+            }
+          },
+          "representative": {
+            "type": "object",
+            "properties": {
+              "name": {"type": "string"},
+              "title": {"type": "string"}
+            }
+          }
+        },
+        "required": ["role", "company_name"]
+      },
+      "minItems": 2
+    },
+    "project_scope": {
+      "type": "object",
+      "properties": {
+        "description": {"type": "string"},
+        "deliverables": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "specifications": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "properties": {
+        "total_duration_weeks": {"type": "integer"},
+        "start_date": {"type": "string", "format": "date"},
+        "end_date": {"type": "string", "format": "date"},
+        "milestones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "milestone_number": {"type": "integer"},
+              "description": {"type": "string"},
+              "due_week": {"type": "integer"},
+              "payment_amount": {"type": "number"}
+            }
+          }
+        }
+      }
+    },
+    "financial_terms": {
+      "type": "object",
+      "properties": {
+        "total_contract_value": {"type": "number"},
+        "currency": {"type": "string", "default": "USD"},
+        "payment_schedule": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": {"type": "string"},
+              "amount": {"type": "number"},
+              "percentage": {"type": "number"},
+              "due_date": {"type": "string"}
+            }
+          }
+        },
+        "late_payment_terms": {
+          "type": "object",
+          "properties": {
+            "interest_rate_monthly": {"type": "number"},
+            "grace_period_days": {"type": "integer"}
+          }
+        }
+      },
+      "required": ["total_contract_value"]
+    },
+    "intellectual_property": {
+      "type": "object",
+      "properties": {
+        "ownership_terms": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "license_terms": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "warranties_and_support": {
+      "type": "object",
+      "properties": {
+        "warranty_period_days": {"type": "integer"},
+        "support_duration_months": {"type": "integer"},
+        "extended_support": {
+          "type": "object",
+          "properties": {
+            "available": {"type": "boolean"},
+            "monthly_cost": {"type": "number"}
+          }
+        },
+        "warranty_terms": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "liability_and_termination": {
+      "type": "object",
+      "properties": {
+        "liability_limit": {"type": "number"},
+        "liability_exclusions": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "termination_notice_days": {"type": "integer"},
+        "immediate_termination_conditions": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "cure_period_days": {"type": "integer"}
+      }
+    },
+    "dispute_resolution": {
+      "type": "object",
+      "properties": {
+        "method": {"type": "string", "enum": ["arbitration", "mediation", "litigation"]},
+        "location": {"type": "string"},
+        "binding": {"type": "boolean"}
+      }
+    },
+    "signatures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "party": {"type": "string"},
+          "signatory_name": {"type": "string"},
+          "signatory_title": {"type": "string"},
+          "signature_date": {"type": "string", "format": "date"}
+        }
+      }
+    }
+  },
+  "required": ["contract_info", "parties", "financial_terms"]
+} 

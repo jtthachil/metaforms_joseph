@@ -1,0 +1,179 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "B2B Requirements Extraction Schema",
+  "properties": {
+    "project_info": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string", "description": "Project name"},
+        "client": {"type": "string", "description": "Client company name"},
+        "contact": {
+          "type": "object",
+          "properties": {
+            "name": {"type": "string"},
+            "email": {"type": "string", "format": "email"},
+            "phone": {"type": "string"},
+            "role": {"type": "string"}
+          }
+        },
+        "total_budget": {"type": "number", "description": "Total project budget in USD"},
+        "duration_weeks": {"type": "integer", "description": "Project duration in weeks"}
+      }
+    },
+    "authentication_requirements": {
+      "type": "object",
+      "properties": {
+        "multi_factor_auth": {"type": "boolean"},
+        "sso_provider": {"type": "string"},
+        "session_timeout_minutes": {"type": "integer"},
+        "password_policy": {
+          "type": "object",
+          "properties": {
+            "min_length": {"type": "integer"},
+            "special_chars_required": {"type": "boolean"}
+          }
+        },
+        "account_lockout_attempts": {"type": "integer"}
+      }
+    },
+    "user_management": {
+      "type": "object",
+      "properties": {
+        "user_roles": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "role": {"type": "string"},
+              "permissions": {"type": "array", "items": {"type": "string"}},
+              "transaction_limit": {"type": "number"}
+            }
+          }
+        },
+        "profile_fields": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "api_specifications": {
+      "type": "object",
+      "properties": {
+        "api_type": {"type": "string", "enum": ["REST", "GraphQL", "SOAP"]},
+        "response_format": {"type": "string", "enum": ["JSON", "XML"]},
+        "rate_limit": {
+          "type": "object",
+          "properties": {
+            "requests_per_hour": {"type": "integer"},
+            "per_user": {"type": "boolean"}
+          }
+        },
+        "versioning_method": {"type": "string"},
+        "current_version": {"type": "string"},
+        "pagination": {
+          "type": "object",
+          "properties": {
+            "supported": {"type": "boolean"},
+            "max_items_per_page": {"type": "integer"}
+          }
+        },
+        "endpoints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "method": {"type": "string", "enum": ["GET", "POST", "PUT", "DELETE", "PATCH"]},
+              "path": {"type": "string"},
+              "description": {"type": "string"}
+            }
+          }
+        }
+      }
+    },
+    "security_requirements": {
+      "type": "object",
+      "properties": {
+        "encryption_in_transit": {"type": "string"},
+        "encryption_at_rest": {"type": "string"},
+        "audit_logging": {"type": "boolean"},
+        "compliance_standards": {
+          "type": "array",
+          "items": {"type": "string", "enum": ["GDPR", "SOX", "HIPAA", "PCI-DSS", "ISO27001"]}
+        },
+        "security_testing": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      }
+    },
+    "performance_requirements": {
+      "type": "object",
+      "properties": {
+        "page_load_time_seconds": {"type": "number"},
+        "api_response_time_ms": {"type": "integer"},
+        "response_time_percentile": {"type": "integer"},
+        "uptime_sla_percentage": {"type": "number"},
+        "max_concurrent_users": {"type": "integer"},
+        "backup_frequency_hours": {"type": "integer"}
+      }
+    },
+    "integrations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "system": {"type": "string"},
+          "purpose": {"type": "string"},
+          "type": {"type": "string", "enum": ["sync", "webhook", "notification", "data_exchange"]}
+        }
+      }
+    },
+    "deployment": {
+      "type": "object",
+      "properties": {
+        "cloud_provider": {"type": "string", "enum": ["AWS", "Azure", "GCP", "On-premise"]},
+        "containerization": {"type": "string", "enum": ["Docker", "Kubernetes", "None"]},
+        "deployment_strategy": {"type": "string", "enum": ["blue-green", "rolling", "canary"]},
+        "environments": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "testing_pipeline": {
+          "type": "object",
+          "properties": {
+            "automated": {"type": "boolean"},
+            "code_coverage_percentage": {"type": "integer"}
+          }
+        }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "phase": {"type": "string"},
+          "description": {"type": "string"},
+          "duration_weeks": {"type": "integer"}
+        }
+      }
+    },
+    "budget_breakdown": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "category": {"type": "string"},
+          "amount": {"type": "number"},
+          "description": {"type": "string"}
+        }
+      }
+    }
+  },
+  "required": ["project_info", "authentication_requirements", "api_specifications"]
+} 

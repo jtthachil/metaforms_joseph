@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "title": "Product Catalog Schema",
+  "properties": {
+    "catalog_info": {
+      "type": "object",
+      "properties": {
+        "total_products": {"type": "integer"},
+        "last_updated": {"type": "string", "format": "date"},
+        "currency": {"type": "string", "default": "USD"}
+      }
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {"type": "string"},
+          "name": {"type": "string"},
+          "category": {"type": "string"},
+          "price": {"type": "number", "minimum": 0},
+          "stock_quantity": {"type": "integer", "minimum": 0},
+          "description": {"type": "string"},
+          "brand": {"type": "string"},
+          "specifications": {
+            "type": "object",
+            "properties": {
+              "weight_kg": {"type": "number"},
+              "dimensions_cm": {"type": "string"},
+              "color": {"type": "string"},
+              "material": {"type": "string"}
+            }
+          },
+          "ratings": {
+            "type": "object",
+            "properties": {
+              "average_rating": {"type": "number", "minimum": 0, "maximum": 5},
+              "review_count": {"type": "integer", "minimum": 0}
+            }
+          },
+          "date_added": {"type": "string", "format": "date"},
+          "availability": {
+            "type": "string",
+            "enum": ["in_stock", "low_stock", "out_of_stock"]
+          }
+        },
+        "required": ["product_id", "name", "category", "price"]
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string"},
+          "product_count": {"type": "integer"}
+        }
+      }
+    },
+    "summary_statistics": {
+      "type": "object",
+      "properties": {
+        "total_value": {"type": "number"},
+        "average_price": {"type": "number"},
+        "most_expensive_product": {"type": "string"},
+        "highest_rated_product": {"type": "string"},
+        "categories_count": {"type": "integer"}
+      }
+    }
+  },
+  "required": ["products"]
+} 

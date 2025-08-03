@@ -1,0 +1,84 @@
+SOFTWARE DEVELOPMENT AGREEMENT
+
+This Software Development Agreement ("Agreement") is entered into on March 15, 2024 ("Effective Date"), between:
+
+CLIENT: TechCorp Industries, LLC
+Address: 123 Business Plaza, Suite 456, New York, NY 10001
+Phone: (555) 987-6543
+Email: contracts@techcorp.com
+Representative: Michael Rodriguez, CTO
+
+DEVELOPER: Digital Solutions Group Inc.
+Address: 789 Innovation Drive, San Francisco, CA 94107  
+Phone: (555) 234-5678
+Email: legal@digitalsolutions.com
+Representative: Jennifer Kim, CEO
+
+ARTICLE 1: PROJECT SCOPE
+The Developer agrees to design, develop, and deliver a Customer Relationship Management (CRM) system ("Software") with the following specifications:
+- Web-based application with responsive design
+- User authentication and role-based access control
+- Contact management with import/export functionality
+- Sales pipeline tracking and reporting
+- Integration with email marketing platforms
+- Mobile app for iOS and Android
+- API for third-party integrations
+
+ARTICLE 2: TIMELINE AND MILESTONES
+Project Duration: 16 weeks from the Effective Date
+Milestone 1: Requirements analysis and design (Week 4) - $25,000
+Milestone 2: Backend development and database setup (Week 8) - $40,000
+Milestone 3: Frontend development and UI/UX (Week 12) - $35,000
+Milestone 4: Testing, deployment, and documentation (Week 16) - $20,000
+
+ARTICLE 3: COMPENSATION
+Total Contract Value: $120,000 USD
+Payment Schedule:
+- 20% ($24,000) upon signing this Agreement
+- 25% ($30,000) upon completion of Milestone 1
+- 30% ($36,000) upon completion of Milestone 2
+- 25% ($30,000) upon final delivery and acceptance
+
+Late Payment: Interest at 1.5% per month on overdue amounts
+
+ARTICLE 4: INTELLECTUAL PROPERTY
+- Client retains ownership of all custom-developed software
+- Developer retains rights to pre-existing tools and frameworks
+- Developer grants Client perpetual license to use delivered software
+- Client owns all data and content uploaded to the system
+
+ARTICLE 5: CONFIDENTIALITY
+Both parties agree to maintain confidentiality of proprietary information for 5 years after Agreement termination.
+
+ARTICLE 6: WARRANTIES AND SUPPORT
+- 90-day warranty period for defects and bugs
+- 6 months of technical support included
+- Extended support available at $500/month after warranty period
+- Developer warrants software will be free from material defects
+
+ARTICLE 7: LIMITATION OF LIABILITY
+Developer's liability is limited to the total contract value ($120,000).
+Neither party liable for indirect, incidental, or consequential damages.
+
+ARTICLE 8: TERMINATION
+- Either party may terminate with 30 days written notice
+- Client pays for work completed up to termination date
+- Immediate termination allowed for material breach after 15-day cure period
+
+ARTICLE 9: GOVERNING LAW
+This Agreement is governed by the laws of the State of California.
+Disputes resolved through binding arbitration in San Francisco, CA.
+
+ARTICLE 10: MISCELLANEOUS
+- Force majeure clause for unforeseeable circumstances
+- Agreement may be amended only in writing
+- Entire agreement supersedes all previous negotiations
+
+IN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.
+
+CLIENT:                           DEVELOPER:
+TechCorp Industries, LLC          Digital Solutions Group Inc.
+
+_________________________         _________________________
+Michael Rodriguez, CTO            Jennifer Kim, CEO
+Date: March 15, 2024             Date: March 15, 2024 

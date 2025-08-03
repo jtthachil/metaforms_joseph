@@ -1,0 +1,11 @@
+Product ID,Product Name,Category,Price,Stock Quantity,Description,Brand,Weight (kg),Dimensions (cm),Color,Material,Rating,Reviews Count,Date Added
+PRD001,Wireless Bluetooth Headphones,Electronics,149.99,45,Premium noise-cancelling wireless headphones with 30-hour battery life,AudioTech,0.3,20x18x7,Black,Plastic/Metal,4.5,1247,2024-01-15
+PRD002,Ergonomic Office Chair,Furniture,299.99,12,Adjustable height office chair with lumbar support and breathable mesh,OfficeMax,15.2,65x65x110,Gray,Mesh/Steel,4.2,523,2024-01-18
+PRD003,Stainless Steel Water Bottle,Kitchen,24.99,156,Double-wall insulated water bottle keeps drinks cold for 24h or hot for 12h,HydroLife,0.6,7x7x28,Blue,Stainless Steel,4.7,2103,2024-01-20
+PRD004,Organic Cotton T-Shirt,Clothing,19.99,89,100% organic cotton crew neck t-shirt in various sizes,EcoWear,0.2,Varies,White,Organic Cotton,4.3,342,2024-01-22
+PRD005,LED Desk Lamp,Electronics,59.99,34,Adjustable LED desk lamp with USB charging port and touch controls,BrightLight,1.1,15x15x45,Silver,Metal/Plastic,4.4,678,2024-01-25
+PRD006,Yoga Mat Premium,Sports,39.99,67,Non-slip premium yoga mat with carrying strap - 6mm thick,FlexFit,1.8,183x61x0.6,Purple,TPE,4.6,891,2024-01-28
+PRD007,Coffee Maker 12-Cup,Kitchen,89.99,23,Programmable coffee maker with thermal carafe and auto shut-off,BrewMaster,3.2,35x20x38,Black,Plastic/Glass,4.1,456,2024-02-01
+PRD008,Bluetooth Speaker,Electronics,79.99,78,Portable waterproof Bluetooth speaker with 360-degree sound,SoundWave,0.9,10x10x18,Red,Plastic/Fabric,4.5,1567,2024-02-03
+PRD009,Running Shoes,Footwear,129.99,41,Lightweight running shoes with cushioned sole and breathable upper,SpeedRun,0.4,Varies,Black/White,Synthetic,4.3,789,2024-02-05
+PRD010,Laptop Stand,Electronics,35.99,94,Adjustable aluminum laptop stand for improved ergonomics,TechStand,0.8,26x23x5,Silver,Aluminum,4.4,234,2024-02-08 

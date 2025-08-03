@@ -1,0 +1,86 @@
+Subject: Final Requirements for Customer Portal Integration - Round 3
+
+From: sarah.chen@acmecorp.com
+To: dev-team@techsolutions.com
+
+Hi Team,
+
+After multiple rounds of discussions with stakeholders, here are the FINAL requirements for the Customer Portal Integration project:
+
+AUTHENTICATION REQUIREMENTS:
+- Multi-factor authentication mandatory for all users
+- Single Sign-On (SSO) integration with Azure AD
+- Session timeout: 30 minutes of inactivity
+- Password policy: minimum 12 characters, special chars required
+- Account lockout after 5 failed attempts
+
+USER MANAGEMENT:
+- Three user roles: Admin, Manager, Customer
+- Admin users can manage all accounts and permissions
+- Managers can view reports and approve transactions up to $50,000
+- Customers can view their own data and submit requests
+- User profile must include: name, email, phone, company, role, department
+
+API SPECIFICATIONS:
+- REST API with JSON responses
+- Rate limiting: 1000 requests per hour per user
+- API versioning using header: "API-Version: 2.1"
+- All endpoints must support pagination (max 100 items per page)
+- Required endpoints:
+  * GET /users - list users
+  * POST /users - create user  
+  * PUT /users/{id} - update user
+  * DELETE /users/{id} - delete user
+  * GET /transactions - list transactions
+  * POST /transactions - create transaction
+
+SECURITY REQUIREMENTS:
+- All data encrypted in transit (TLS 1.3)
+- PII data encrypted at rest using AES-256
+- Audit logging for all user actions
+- Compliance with GDPR and SOX requirements
+- Regular security scans and penetration testing
+
+PERFORMANCE REQUIREMENTS:
+- Page load time: < 2 seconds
+- API response time: < 500ms for 95% of requests
+- System availability: 99.9% uptime SLA
+- Support for up to 10,000 concurrent users
+- Database backup every 4 hours
+
+INTEGRATION REQUIREMENTS:
+- Salesforce CRM integration for customer data sync
+- QuickBooks integration for financial data
+- Slack notifications for high-priority alerts
+- Email notifications for account changes
+- Webhook support for real-time event notifications
+
+DEPLOYMENT:
+- AWS cloud infrastructure
+- Docker containerization
+- Blue-green deployment strategy
+- Staging environment must mirror production
+- Automated testing pipeline with 90% code coverage
+
+TIMELINE:
+- Phase 1 (Authentication): 3 weeks
+- Phase 2 (User Management): 2 weeks  
+- Phase 3 (API Development): 4 weeks
+- Phase 4 (Integration): 3 weeks
+- Testing and deployment: 2 weeks
+- Total project duration: 14 weeks
+
+BUDGET:
+- Development team: $180,000
+- Infrastructure costs: $25,000
+- Third-party licenses: $15,000
+- Testing and QA: $30,000
+- Total budget: $250,000
+
+Please confirm receipt and provide initial technical assessment by Friday.
+
+Best regards,
+Sarah Chen
+Project Manager, ACME Corp
+Phone: (555) 123-4567
+Email: sarah.chen@acmecorp.com 
